@@ -1,4 +1,4 @@
-FROM matrixdotorg/synapse:v1.166.0
+FROM matrixdotorg/synapse:v1.167.0
 
 
 RUN apt-get update && apt-get install -y \
